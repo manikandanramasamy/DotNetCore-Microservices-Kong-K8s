@@ -14,10 +14,12 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{574CFFBF-696
 		k8s\00-NameSpaces.yaml = k8s\00-NameSpaces.yaml
 		k8s\01-Deployments.yaml = k8s\01-Deployments.yaml
 		k8s\02-services.yaml = k8s\02-services.yaml
-		k8s\03-kong-plugin.yaml = k8s\03-kong-plugin.yaml
-		k8s\04-ingress.yaml = k8s\04-ingress.yaml
-		k8s\05-Kong-service.yaml = k8s\05-Kong-service.yaml
-		k8s\06-IngressClass.yaml = k8s\06-IngressClass.yaml
+		k8s\03-Kong-auth-plugin.yaml = k8s\03-Kong-auth-plugin.yaml
+		k8s\04-Kong-secret.yaml = k8s\04-Kong-secret.yaml
+		k8s\05-Kong-consumer.yaml = k8s\05-Kong-consumer.yaml
+		k8s\06-Kong-rate-limit.yaml = k8s\06-Kong-rate-limit.yaml
+		k8s\07-Ingress.yaml = k8s\07-Ingress.yaml
+		k8s\readme.md = k8s\readme.md
 	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}"
