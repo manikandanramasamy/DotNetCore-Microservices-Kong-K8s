@@ -1,0 +1,32 @@
+# kong-ingress.yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+ name: microservice-demo-ingress
+ namespace: microservice-demo
+ annotations:
+   konghq.com/strip-path: "true"
+   konghq.com/plugins: kong-auth-plugin, kong-ratelimit-plugin    # Plugin names referenced in KongPlugin resources
+   #konghq.com/plugins: <auth-plugin-name>, <ratelimit-plugin-name>    # Plugin names referenced in KongPlugin resources
+   kubernetes.io/ingress.class: kong
+   konghq.com/methods: "GET, POST"  
+spec:
+ ingressClassName: kong
+ rules:
+   - http:
+       paths:
+         - path: /payment
+           pathType: Prefix
+           backend:
+             service:
+               name: ms-paymentservice
+               port:
+                 number: 80
+         - path: /order
+           pathType: Prefix
+           backend:
+             service:
+               name: ms-orderservice   # Name of your new K8s Service
+               port:
+                 number: 80
+  

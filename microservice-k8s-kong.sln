@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderApi", "OrderApi\OrderApi.csproj", "{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentApi", "PaymentApi\PaymentApi.csproj", "{DB0F8201-B446-4011-A9CF-7C8797800352}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{605AFB88-4398-422B-8990-2DF0B1DC703D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{574CFFBF-6966-462D-B60B-B4DBFB4C8B46}"
+	ProjectSection(SolutionItems) = preProject
+		k8s\00-NameSpaces.yaml = k8s\00-NameSpaces.yaml
+		k8s\01-Deployments.yaml = k8s\01-Deployments.yaml
+		k8s\02-services.yaml = k8s\02-services.yaml
+		k8s\03-kong-plugin.yaml = k8s\03-kong-plugin.yaml
+		k8s\04-ingress.yaml = k8s\04-ingress.yaml
+		k8s\05-Kong-service.yaml = k8s\05-Kong-service.yaml
+		k8s\06-IngressClass.yaml = k8s\06-IngressClass.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB0F8201-B446-4011-A9CF-7C8797800352}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB0F8201-B446-4011-A9CF-7C8797800352}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB0F8201-B446-4011-A9CF-7C8797800352}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB0F8201-B446-4011-A9CF-7C8797800352}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D} = {605AFB88-4398-422B-8990-2DF0B1DC703D}
+	EndGlobalSection
+EndGlobal

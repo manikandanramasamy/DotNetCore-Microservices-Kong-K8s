@@ -1,0 +1,34 @@
+# -------------------------
+# Order Service
+# -------------------------
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: ms-orderservice
+  namespace: microservice-demo
+spec:
+  selector:
+    app: ms-orderservice
+  ports:
+    - port: 80
+      targetPort: 8080
+ 
+---
+
+# -------------------------
+# Payment Service
+# -------------------------
+ 
+apiVersion: v1
+kind: Service
+metadata:
+  name: ms-paymentservice
+  namespace: microservice-demo
+spec:
+  selector:
+    app: ms-paymentservice
+  ports:
+    - port: 80
+      targetPort: 8080
+ 
