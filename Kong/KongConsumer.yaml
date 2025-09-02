@@ -1,0 +1,12 @@
+# kong-consumer.yaml
+apiVersion: configuration.konghq.com/v1
+kind: KongConsumer
+metadata:
+ name: api-consumer   # Unique name for this consumer
+ namespace: microservice-k8s-kong
+ annotations:
+  kubernetes.io/ingress.class: kong
+username: api-user      # Username for this consumer
+custom_id: api      # Unique ID for this consumer
+credentials:
+ - kong-apikey  # Name of the Secret containing the API key

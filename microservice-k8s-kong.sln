@@ -3,26 +3,68 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.12.35527.113
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderApi", "OrderApi\OrderApi.csproj", "{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{605AFB88-4398-422B-8990-2DF0B1DC703D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentApi", "PaymentApi\PaymentApi.csproj", "{DB0F8201-B446-4011-A9CF-7C8797800352}"
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{605AFB88-4398-422B-8990-2DF0B1DC703D}"
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{574CFFBF-6966-462D-B60B-B4DBFB4C8B46}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "OrderService", "OrderService", "{5B412478-AE8E-4B8E-8026-CC022B1FB197}"
 	ProjectSection(SolutionItems) = preProject
-		k8s\00-NameSpaces.yaml = k8s\00-NameSpaces.yaml
-		k8s\01-Deployments.yaml = k8s\01-Deployments.yaml
-		k8s\02-services.yaml = k8s\02-services.yaml
-		k8s\03-Kong-auth-plugin.yaml = k8s\03-Kong-auth-plugin.yaml
-		k8s\04-Kong-secret.yaml = k8s\04-Kong-secret.yaml
-		k8s\05-Kong-consumer.yaml = k8s\05-Kong-consumer.yaml
-		k8s\06-Kong-rate-limit.yaml = k8s\06-Kong-rate-limit.yaml
-		k8s\07-Ingress.yaml = k8s\07-Ingress.yaml
-		k8s\readme.md = k8s\readme.md
+		OrderService\README.md = OrderService\README.md
 	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PaymentService", "PaymentService", "{9FDADD47-70A8-4533-8BEE-6FA3F002950B}"
+	ProjectSection(SolutionItems) = preProject
+		PaymentService\README.md = PaymentService\README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderService.Application", "OrderService\src\OrderService.Application\OrderService.Application.csproj", "{015F3EF1-4923-4282-8D35-324D7A85BF14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderService.Domain", "OrderService\src\OrderService.Domain\OrderService.Domain.csproj", "{87C744A3-79E2-4974-B6DC-01CF3AE5B9EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderService.Infrastructure", "OrderService\src\OrderService.Infrastructure\OrderService.Infrastructure.csproj", "{192A5A72-A239-41EE-BD81-198EFDD59B2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderService.API", "OrderService\src\OrderService.API\OrderService.API.csproj", "{9F7A1F7C-75F0-4BB3-9D23-A6B9A510B76E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService.Application", "PaymentService\src\PaymentService.Application\PaymentService.Application.csproj", "{FB9AD483-BE12-4905-9E30-D927412E1FE2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService.Domain", "PaymentService\src\PaymentService.Domain\PaymentService.Domain.csproj", "{496EFAFC-C030-4042-B8BA-4F6188AA76CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService.Infrastructure", "PaymentService\src\PaymentService.Infrastructure\PaymentService.Infrastructure.csproj", "{EE1B793E-D30E-4FA0-A134-C704DE1E7F21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService.Tests", "PaymentService\src\PaymentService.Tests\PaymentService.Tests.csproj", "{3B94B349-7E92-4DC5-98AD-B0F8BD3CE4A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService.API", "PaymentService\src\PaymentService.API\PaymentService.API.csproj", "{634D7ECF-0BA6-4093-AC01-BE8B3A11C2C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared.Common", "Common\src\Shared.Common\Shared.Common.csproj", "{B993BEA4-1334-4343-BBFF-D693A101768D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{2C7E139E-F20D-4A05-A673-B0FD2DEBA3AE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B4527164-84A6-4B38-A399-6B35467D3F4E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".env", ".env", "{AB0B2C70-B765-4BA1-917D-1D1D9F06E7C1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{0E302239-E5A0-442B-9742-2FCFF03C5415}"
+	ProjectSection(SolutionItems) = preProject
+		scripts\build.sh = scripts\build.sh
+		scripts\deploy.sh = scripts\deploy.sh
+		scripts\setup-env.sh = scripts\setup-env.sh
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "K8S", "K8S", "{7C583D87-99B6-489D-ABEB-5554AF1BB6D8}"
+	ProjectSection(SolutionItems) = preProject
+		K8S\00-NameSpaces.yaml = K8S\00-NameSpaces.yaml
+		K8S\01-Deployments.yaml = K8S\01-Deployments.yaml
+		K8S\02-Services.yaml = K8S\02-Services.yaml
+		K8S\07-Ingress.yaml = K8S\07-Ingress.yaml
+	EndProjectSection
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{09CD6285-4502-4747-AF68-E6E070BAE87B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Kong", "Kong", "{1450DE88-7D0E-45EB-92B3-92071BD104F4}"
+	ProjectSection(SolutionItems) = preProject
+		K8S\03-Kong-auth-plugin.yaml = K8S\03-Kong-auth-plugin.yaml
+		K8S\04-Kong-secret.yaml = K8S\04-Kong-secret.yaml
+		K8S\05-Kong-consumer.yaml = K8S\05-Kong-consumer.yaml
+		K8S\06-Kong-rate-limit.yaml = K8S\06-Kong-rate-limit.yaml
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -30,23 +72,66 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8EB37FBC-F92C-4D84-A12C-42C2C3C03D05}.Release|Any CPU.Build.0 = Release|Any CPU
-		{DB0F8201-B446-4011-A9CF-7C8797800352}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{DB0F8201-B446-4011-A9CF-7C8797800352}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{DB0F8201-B446-4011-A9CF-7C8797800352}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{DB0F8201-B446-4011-A9CF-7C8797800352}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{015F3EF1-4923-4282-8D35-324D7A85BF14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{015F3EF1-4923-4282-8D35-324D7A85BF14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{015F3EF1-4923-4282-8D35-324D7A85BF14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{015F3EF1-4923-4282-8D35-324D7A85BF14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87C744A3-79E2-4974-B6DC-01CF3AE5B9EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87C744A3-79E2-4974-B6DC-01CF3AE5B9EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87C744A3-79E2-4974-B6DC-01CF3AE5B9EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87C744A3-79E2-4974-B6DC-01CF3AE5B9EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{192A5A72-A239-41EE-BD81-198EFDD59B2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{192A5A72-A239-41EE-BD81-198EFDD59B2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{192A5A72-A239-41EE-BD81-198EFDD59B2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{192A5A72-A239-41EE-BD81-198EFDD59B2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F7A1F7C-75F0-4BB3-9D23-A6B9A510B76E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F7A1F7C-75F0-4BB3-9D23-A6B9A510B76E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F7A1F7C-75F0-4BB3-9D23-A6B9A510B76E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F7A1F7C-75F0-4BB3-9D23-A6B9A510B76E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB9AD483-BE12-4905-9E30-D927412E1FE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB9AD483-BE12-4905-9E30-D927412E1FE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB9AD483-BE12-4905-9E30-D927412E1FE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB9AD483-BE12-4905-9E30-D927412E1FE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{496EFAFC-C030-4042-B8BA-4F6188AA76CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{496EFAFC-C030-4042-B8BA-4F6188AA76CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{496EFAFC-C030-4042-B8BA-4F6188AA76CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{496EFAFC-C030-4042-B8BA-4F6188AA76CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE1B793E-D30E-4FA0-A134-C704DE1E7F21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE1B793E-D30E-4FA0-A134-C704DE1E7F21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE1B793E-D30E-4FA0-A134-C704DE1E7F21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE1B793E-D30E-4FA0-A134-C704DE1E7F21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B94B349-7E92-4DC5-98AD-B0F8BD3CE4A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B94B349-7E92-4DC5-98AD-B0F8BD3CE4A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B94B349-7E92-4DC5-98AD-B0F8BD3CE4A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B94B349-7E92-4DC5-98AD-B0F8BD3CE4A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{634D7ECF-0BA6-4093-AC01-BE8B3A11C2C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{634D7ECF-0BA6-4093-AC01-BE8B3A11C2C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{634D7ECF-0BA6-4093-AC01-BE8B3A11C2C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{634D7ECF-0BA6-4093-AC01-BE8B3A11C2C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B993BEA4-1334-4343-BBFF-D693A101768D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B993BEA4-1334-4343-BBFF-D693A101768D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B993BEA4-1334-4343-BBFF-D693A101768D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B993BEA4-1334-4343-BBFF-D693A101768D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09CD6285-4502-4747-AF68-E6E070BAE87B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09CD6285-4502-4747-AF68-E6E070BAE87B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09CD6285-4502-4747-AF68-E6E070BAE87B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09CD6285-4502-4747-AF68-E6E070BAE87B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{8A84E497-2CE0-4CB3-85AB-0E9757DD819D} = {605AFB88-4398-422B-8990-2DF0B1DC703D}
+		{015F3EF1-4923-4282-8D35-324D7A85BF14} = {2C7E139E-F20D-4A05-A673-B0FD2DEBA3AE}
+		{87C744A3-79E2-4974-B6DC-01CF3AE5B9EF} = {2C7E139E-F20D-4A05-A673-B0FD2DEBA3AE}
+		{192A5A72-A239-41EE-BD81-198EFDD59B2A} = {2C7E139E-F20D-4A05-A673-B0FD2DEBA3AE}
+		{9F7A1F7C-75F0-4BB3-9D23-A6B9A510B76E} = {2C7E139E-F20D-4A05-A673-B0FD2DEBA3AE}
+		{FB9AD483-BE12-4905-9E30-D927412E1FE2} = {B4527164-84A6-4B38-A399-6B35467D3F4E}
+		{496EFAFC-C030-4042-B8BA-4F6188AA76CC} = {B4527164-84A6-4B38-A399-6B35467D3F4E}
+		{EE1B793E-D30E-4FA0-A134-C704DE1E7F21} = {B4527164-84A6-4B38-A399-6B35467D3F4E}
+		{3B94B349-7E92-4DC5-98AD-B0F8BD3CE4A9} = {B4527164-84A6-4B38-A399-6B35467D3F4E}
+		{634D7ECF-0BA6-4093-AC01-BE8B3A11C2C6} = {B4527164-84A6-4B38-A399-6B35467D3F4E}
+		{B993BEA4-1334-4343-BBFF-D693A101768D} = {605AFB88-4398-422B-8990-2DF0B1DC703D}
+		{2C7E139E-F20D-4A05-A673-B0FD2DEBA3AE} = {5B412478-AE8E-4B8E-8026-CC022B1FB197}
+		{B4527164-84A6-4B38-A399-6B35467D3F4E} = {9FDADD47-70A8-4533-8BEE-6FA3F002950B}
 	EndGlobalSection
 EndGlobal

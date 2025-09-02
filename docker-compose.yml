@@ -1,0 +1,15 @@
+services:
+  paymentservice.api:
+    image: ${DOCKER_REGISTRY-}paymentserviceapi
+    build:
+      context: .
+      dockerfile: PaymentService/src/PaymentService.API/Dockerfile
+    ports:
+      - "5001:8080"
+  orderservice.api:
+    image: ${DOCKER_REGISTRY-}orderserviceapi
+    build:
+      context: .
+      dockerfile: OrderService/src/OrderService.API/Dockerfile
+    ports:
+      - "5002:8080"
